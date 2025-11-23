@@ -1,0 +1,7 @@
+{
+  "hidden_channels": 64,
+  "num_classe": 2,
+  "learning_rate": 0.01,
+  "epochs": 100,
+  "batch_size": 32
+}
